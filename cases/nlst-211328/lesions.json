@@ -6,7 +6,7 @@
       "source": "NLSTSeg manual mask",
       "centroid_lps": [
         -78.93,
-        50.27,
+        74.24,
         -1559.3
       ],
       "radius_mm": 14.26,
@@ -16,14 +16,14 @@
         31.2
       ],
       "volume_ml": 12.142,
-      "lobe": "RML",
+      "lobe": "RLL",
       "lobe_source": "lobe mask",
       "segment": {
-        "name": "Right middle lobe, lateral segment",
-        "bronchus": "Right middle lobe bronchus, lateral segment",
-        "code": "RB4",
-        "lobe": "RML",
-        "fraction": 0.541,
+        "name": "Right lower lobe, anterior basal segment",
+        "bronchus": "Right lower lobe bronchus, anterior basal segment",
+        "code": "RB8",
+        "lobe": "RLL",
+        "fraction": 0.913,
         "airway_label_status": "suggested",
         "status": "suggested"
       },
