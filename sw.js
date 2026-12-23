@@ -1,11 +1,11 @@
-// BronchoTrainer service worker. Template: vite.config.ts fills in 673d21020865 and ["./","assets/index-0VM1UcEu.css","assets/index-asgGtjAW.js","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"] at build time.
+// BronchoTrainer service worker. Template: vite.config.ts fills in 367c85dcd683 and ["./","assets/index-0VM1UcEu.css","assets/index-V6X2Z0EC.js","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"] at build time.
 //  - app shell (html, js, css, icons): precached on install, cache-first (index.html is network-first)
 //  - /cases/*: cached on first use. index.json, case.json and tree.json are network-first (cache fallback); big files are cache-first
 //    and never precached. The cache name carries a hash of the published case files, so changed data starts a fresh cache.
 const VERSION = "__VERSION__";
 const PRECACHE = __PRECACHE__;
 const SHELL = `bt-shell-${VERSION}`;
-const CASES = `bt-cases-418ff5bbed85`;
+const CASES = `bt-cases-d985867700f1`;
 const scope = self.registration.scope;
 const abs = (p) => new URL(p, scope).href;
 
