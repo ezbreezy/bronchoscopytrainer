@@ -13,9 +13,11 @@ This repository contains only the built site. The source is private.
 - CT data: LIDC-IDRI (Armato SG III et al.), The Cancer Imaging Archive, CC BY 3.0.
   https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX
 - Planner cases: National Lung Screening Trial CTs (TCIA, CC BY 4.0) with NLSTSeg lesion masks (Krishnaswamy D, Clunie DA,
-  Fedorov A; CC BY 4.0), and LIDC-IDRI CT and nodule annotations (CC BY 3.0). Full attribution per case is shown in the planner.
+  Fedorov A; CC BY 4.0), and LIDC-IDRI CT and nodule annotations (CC BY 3.0). Listed per case in credits.html.
 - Segmentation: TotalSegmentator. Wasserthal J et al. "TotalSegmentator: Robust Segmentation of 104 Anatomic Structures
   in CT Images", Radiology: Artificial Intelligence, 2023. https://doi.org/10.1148/ryai.230024
+
+- Software: every library and its licence is listed in credits.html.
 
 ## Disclaimer
 
