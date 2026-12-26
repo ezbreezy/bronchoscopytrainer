@@ -1,0 +1,25 @@
+{
+ "case_id": "ebus-drawn",
+ "title": "Drawn teaching anatomy",
+ "attribution": [
+  "Drawn for this site; not from a patient scan"
+ ],
+ "files": {
+  "tree": "tree.json",
+  "mesh": "airways.glb"
+ },
+ "bounds_lps": {
+  "min": [
+   -54.592,
+   -32.695,
+   -77.4
+  ],
+  "max": [
+   65.786,
+   26.792,
+   116.939
+  ]
+ },
+ "generated": "2026-12-26",
+ "bronchmap_version": "0.0.1"
+}
