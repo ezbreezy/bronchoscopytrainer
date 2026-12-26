@@ -1,0 +1,27 @@
+{
+  "case_id": "lynos-13",
+  "title": "Contrast chest CT with labelled lymph nodes (LyNoS patient 13)",
+  "attribution": [
+    "Bouget D, Pedersen A, Vanel J, Leira HO, Lango T (SINTEF; St. Olavs hospital) \u2014 CC BY 4.0",
+    "Bouget D et al. Mediastinal lymph nodes segmentation using 3D convolutional neural network ensembles and anatomical priors guiding. Comput Methods Biomech Biomed Eng Imaging Vis 2023;11(1):44-58. https://doi.org/10.1080/21681163.2022.2043778",
+    "https://zenodo.org/records/10102261 (files from https://huggingface.co/datasets/andreped/LyNoS)"
+  ],
+  "files": {
+    "tree": "tree.json",
+    "mesh": "airways.glb"
+  },
+  "bounds_lps": {
+    "min": [
+      -41.493,
+      -163.806,
+      125.577
+    ],
+    "max": [
+      62.175,
+      -111.458,
+      254.741
+    ]
+  },
+  "generated": "2026-12-26",
+  "bronchmap_version": "0.0.1"
+}

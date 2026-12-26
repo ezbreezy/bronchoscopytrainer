@@ -2,8 +2,8 @@
 //  - app shell (html, js, css, icons): precached on install, cache-first (index.html is network-first)
 //  - /cases/*: cached on first use. index.json, case.json and tree.json are network-first (cache fallback); big files are cache-first
 //    and never precached. The cache name carries a hash of the published case files, so changed data starts a fresh cache.
-const VERSION = "1dbb1fe0d559";
-const PRECACHE = ["./","assets/index-0VM1UcEu.css","assets/index-eyvSxyXd.js","credits.html","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"];
+const VERSION = "8de602480357";
+const PRECACHE = ["./","assets/index-0VM1UcEu.css","assets/index-D-Guc9RI.js","credits.html","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"];
 const SHELL = `bt-shell-${VERSION}`;
 const CASES = `bt-cases-d985867700f1`;
 const scope = self.registration.scope;
@@ -69,7 +69,7 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin || !url.href.startsWith(scope)) return;
-  if (url.href.startsWith(abs("planner/"))) return; // the BronchMap planner ships under planner/: not ours to cache
+  if (["planner/", "ebus/"].some((p) => url.href.startsWith(abs(p)))) return; // the other apps ship in these folders: not ours to cache
   if (req.headers.has("range")) return; // let the network handle partial requests
   if (url.href.split(/[?#]/)[0] === abs("credits.html")) {
     event.respondWith(cacheFirst(req, SHELL)); // its own page: must not replace the cached index.html

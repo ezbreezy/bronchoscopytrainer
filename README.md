@@ -6,6 +6,8 @@ the airways. Open it at https://ezbreezy.github.io/bronchoscopytrainer/. It also
 The BronchMap planner demo (plan a bronchoscopic route to a lesion on a public CT; research prototype, not for clinical
 use) is under /planner/: https://ezbreezy.github.io/bronchoscopytrainer/planner/.
 
+The EBUS anatomy trial (simulated ultrasound from a public CT) is under /ebus/.
+
 This repository contains only the built site. The source is private.
 
 ## Credits
@@ -14,6 +16,7 @@ This repository contains only the built site. The source is private.
   https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX
 - Planner cases: National Lung Screening Trial CTs (TCIA, CC BY 4.0) with NLSTSeg lesion masks (Krishnaswamy D, Clunie DA,
   Fedorov A; CC BY 4.0), and LIDC-IDRI CT and nodule annotations (CC BY 3.0). Listed per case in credits.html.
+- EBUS anatomy: LyNoS patient 13 (Bouget D et al., SINTEF), CC BY 4.0. https://zenodo.org/records/10102261
 - Segmentation: TotalSegmentator. Wasserthal J et al. "TotalSegmentator: Robust Segmentation of 104 Anatomic Structures
   in CT Images", Radiology: Artificial Intelligence, 2023. https://doi.org/10.1148/ryai.230024
 
