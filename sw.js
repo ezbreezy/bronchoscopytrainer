@@ -2,8 +2,8 @@
 //  - app shell (html, js, css, icons): precached on install, cache-first (index.html is network-first)
 //  - /cases/*: cached on first use. index.json, case.json and tree.json are network-first (cache fallback); big files are cache-first
 //    and never precached. The cache name carries a hash of the published case files, so changed data starts a fresh cache.
-const VERSION = "acc02f8e5f4d";
-const PRECACHE = ["./","assets/index-9iZAWfAD.css","assets/index-CwO3tYeu.js","credits.html","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"];
+const VERSION = "e7d9849be47a";
+const PRECACHE = ["./","assets/index-9iZAWfAD.css","assets/index-R_Dy9V-Z.js","credits.html","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"];
 const SHELL = `bt-shell-${VERSION}`;
 const CASES = `bt-cases-d985867700f1`;
 const scope = self.registration.scope;
